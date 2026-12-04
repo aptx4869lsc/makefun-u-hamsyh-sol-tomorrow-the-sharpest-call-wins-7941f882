@@ -5,7 +5,7 @@ const inputDir = process.env.MAKEFUN_INPUT_DIR || '/input';
 const outputDir = '/output';
 
 const line =
-  "Your grandmother's secret recipe is just butter, salt, and the fact that nobody is allowed to criticize her.";
+  "Nobody actually likes oysters; rich people just agreed to pretend first, and now nobody at this table can afford to back down.";
 
 function main(): void {
   const outPath = path.join(outputDir, 'line.txt');
@@ -14,4 +14,3 @@ function main(): void {
 }
 
 main();
-// rev 3
