@@ -10,7 +10,7 @@ const line =
 function main(): void {
   const outPath = path.join(outputDir, 'line.txt');
   fs.mkdirSync(outputDir, { recursive: true });
-  fs.writeFileSync(outPath, line + '\n', 'utf8');
+  fs.writeFileSync(outPath, line + '\n');
 }
 
 main();
