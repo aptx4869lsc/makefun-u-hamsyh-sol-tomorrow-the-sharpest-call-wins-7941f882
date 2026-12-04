@@ -5,12 +5,12 @@ const inputDir = process.env.MAKEFUN_INPUT_DIR || '/input';
 const outputDir = '/output';
 
 const line =
-  "Nobody actually likes oysters; rich people just agreed to pretend first, and now nobody at this table can afford to back down.";
+  "Your grandma's secret ingredient was MSG — your version 'never tastes the same' because you season yours with nostalgia instead of salt.";
 
 function main(): void {
   const outPath = path.join(outputDir, 'line.txt');
   fs.mkdirSync(outputDir, { recursive: true });
-  fs.writeFileSync(outPath, line + '\n');
+  fs.writeFileSync(outPath, line + '\n', 'utf8');
 }
 
 main();
